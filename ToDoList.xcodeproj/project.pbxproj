@@ -6,47 +6,212 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		281C808E2E44A0CC00D13DA3 /* TaskViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C808D2E44A0CA00D13DA3 /* TaskViewController.swift */; };
+		281C80962E48935800D13DA3 /* ListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C80952E48935600D13DA3 /* ListViewController.swift */; };
+		281C80982E48935F00D13DA3 /* ListInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C80972E48935B00D13DA3 /* ListInteractor.swift */; };
+		281C809A2E48936600D13DA3 /* ListPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C80992E48936200D13DA3 /* ListPresenter.swift */; };
+		281C809C2E48936E00D13DA3 /* ListEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C809B2E48936A00D13DA3 /* ListEntity.swift */; };
+		281C809E2E48937400D13DA3 /* ListRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C809D2E48937100D13DA3 /* ListRouter.swift */; };
+		281C80A22E489DCE00D13DA3 /* UIColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C80A12E489DCB00D13DA3 /* UIColor.swift */; };
+		281C80AF2E49D8E900D13DA3 /* ListMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C80AE2E49D8E100D13DA3 /* ListMainView.swift */; };
+		281C80B22E49D91D00D13DA3 /* TaskMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C80B12E49D91700D13DA3 /* TaskMainView.swift */; };
+		281C80B42E49DA1600D13DA3 /* TaskPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C80B32E49DA1200D13DA3 /* TaskPresenter.swift */; };
+		281C80B62E49DAC200D13DA3 /* TaskInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C80B52E49DABE00D13DA3 /* TaskInteractor.swift */; };
+		281C80B82E49DAF600D13DA3 /* TaskEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C80B72E49DAEE00D13DA3 /* TaskEntity.swift */; };
+		281C80BA2E49DAFD00D13DA3 /* TaskRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281C80B92E49DAFA00D13DA3 /* TaskRouter.swift */; };
+		2851CC1C2E4B8F63008947C6 /* ModuleValidityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2851CC1A2E4B8F63008947C6 /* ModuleValidityTests.swift */; };
+		28903F732E40E3A4009E2009 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28903F692E40E3A4009E2009 /* AppDelegate.swift */; };
+		28903F742E40E3A4009E2009 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28903F6E2E40E3A4009E2009 /* SceneDelegate.swift */; };
+		28903F752E40E3A4009E2009 /* ToDoList.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 28903F6F2E40E3A4009E2009 /* ToDoList.xcdatamodeld */; };
+		28903F772E40E3A4009E2009 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 28903F6A2E40E3A4009E2009 /* Assets.xcassets */; };
+		28903F792E40E3A4009E2009 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 28903F6D2E40E3A4009E2009 /* LaunchScreen.storyboard */; };
+		28903FEB2E421BDB009E2009 /* ListItemCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28903FEA2E421BD5009E2009 /* ListItemCell.swift */; };
+		28903FF32E424079009E2009 /* ListItem+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28903FF12E424079009E2009 /* ListItem+CoreDataClass.swift */; };
+		28903FF42E424079009E2009 /* ListItem+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28903FF22E424079009E2009 /* ListItem+CoreDataProperties.swift */; };
+		28903FF72E436EF2009E2009 /* TaskManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28903FF62E436EE8009E2009 /* TaskManager.swift */; };
+		8FF2F24001F0D2BD54AFCC13 /* Pods_ToDoList.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E8AC3BD104C918771274CBF4 /* Pods_ToDoList.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2851CC132E4B65BB008947C6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 289DB3452E40E0E50053E770 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 289DB34C2E40E0E50053E770;
+			remoteInfo = ToDoList;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		281C808D2E44A0CA00D13DA3 /* TaskViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskViewController.swift; sourceTree = "<group>"; };
+		281C80952E48935600D13DA3 /* ListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListViewController.swift; sourceTree = "<group>"; };
+		281C80972E48935B00D13DA3 /* ListInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListInteractor.swift; sourceTree = "<group>"; };
+		281C80992E48936200D13DA3 /* ListPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListPresenter.swift; sourceTree = "<group>"; };
+		281C809B2E48936A00D13DA3 /* ListEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListEntity.swift; sourceTree = "<group>"; };
+		281C809D2E48937100D13DA3 /* ListRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListRouter.swift; sourceTree = "<group>"; };
+		281C80A12E489DCB00D13DA3 /* UIColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIColor.swift; sourceTree = "<group>"; };
+		281C80AE2E49D8E100D13DA3 /* ListMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListMainView.swift; sourceTree = "<group>"; };
+		281C80B12E49D91700D13DA3 /* TaskMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskMainView.swift; sourceTree = "<group>"; };
+		281C80B32E49DA1200D13DA3 /* TaskPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskPresenter.swift; sourceTree = "<group>"; };
+		281C80B52E49DABE00D13DA3 /* TaskInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskInteractor.swift; sourceTree = "<group>"; };
+		281C80B72E49DAEE00D13DA3 /* TaskEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskEntity.swift; sourceTree = "<group>"; };
+		281C80B92E49DAFA00D13DA3 /* TaskRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskRouter.swift; sourceTree = "<group>"; };
+		2851CC0F2E4B65BB008947C6 /* ToDoListTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ToDoListTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2851CC1A2E4B8F63008947C6 /* ModuleValidityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleValidityTests.swift; sourceTree = "<group>"; };
+		28903F692E40E3A4009E2009 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		28903F6A2E40E3A4009E2009 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		28903F6B2E40E3A4009E2009 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		28903F6C2E40E3A4009E2009 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		28903F6E2E40E3A4009E2009 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		28903F722E40E3A4009E2009 /* ToDoList.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ToDoList.xcdatamodel; sourceTree = "<group>"; };
+		28903FEA2E421BD5009E2009 /* ListItemCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListItemCell.swift; sourceTree = "<group>"; };
+		28903FF12E424079009E2009 /* ListItem+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ListItem+CoreDataClass.swift"; sourceTree = "<group>"; };
+		28903FF22E424079009E2009 /* ListItem+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ListItem+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		28903FF62E436EE8009E2009 /* TaskManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskManager.swift; sourceTree = "<group>"; };
 		289DB34D2E40E0E50053E770 /* ToDoList.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDoList.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC24A22991DA6C540181B2B9 /* Pods-ToDoList.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ToDoList.release.xcconfig"; path = "Target Support Files/Pods-ToDoList/Pods-ToDoList.release.xcconfig"; sourceTree = "<group>"; };
+		CEB71F28EAD4409638ACCDF2 /* Pods-ToDoList.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ToDoList.debug.xcconfig"; path = "Target Support Files/Pods-ToDoList/Pods-ToDoList.debug.xcconfig"; sourceTree = "<group>"; };
+		E8AC3BD104C918771274CBF4 /* Pods_ToDoList.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ToDoList.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		289DB3622E40E0E60053E770 /* Exceptions for "ToDoList" folder in "ToDoList" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 289DB34C2E40E0E50053E770 /* ToDoList */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		289DB34F2E40E0E50053E770 /* ToDoList */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				289DB3622E40E0E60053E770 /* Exceptions for "ToDoList" folder in "ToDoList" target */,
-			);
-			path = ToDoList;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
-
 /* Begin PBXFrameworksBuildPhase section */
-		289DB34A2E40E0E50053E770 /* Frameworks */ = {
+		2851CC0C2E4B65BB008947C6 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		289DB34A2E40E0E50053E770 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FF2F24001F0D2BD54AFCC13 /* Pods_ToDoList.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		281C80942E48934B00D13DA3 /* List */ = {
+			isa = PBXGroup;
+			children = (
+				281C80AD2E49D8BC00D13DA3 /* Customs */,
+				281C80952E48935600D13DA3 /* ListViewController.swift */,
+				281C80992E48936200D13DA3 /* ListPresenter.swift */,
+				281C80972E48935B00D13DA3 /* ListInteractor.swift */,
+				281C809B2E48936A00D13DA3 /* ListEntity.swift */,
+				281C809D2E48937100D13DA3 /* ListRouter.swift */,
+			);
+			path = List;
+			sourceTree = "<group>";
+		};
+		281C80A02E489DC200D13DA3 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				281C80A12E489DCB00D13DA3 /* UIColor.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		281C80A82E48D44C00D13DA3 /* Task */ = {
+			isa = PBXGroup;
+			children = (
+				281C80B02E49D91000D13DA3 /* Customs */,
+				281C808D2E44A0CA00D13DA3 /* TaskViewController.swift */,
+				281C80B32E49DA1200D13DA3 /* TaskPresenter.swift */,
+				281C80B52E49DABE00D13DA3 /* TaskInteractor.swift */,
+				281C80B72E49DAEE00D13DA3 /* TaskEntity.swift */,
+				281C80B92E49DAFA00D13DA3 /* TaskRouter.swift */,
+			);
+			path = Task;
+			sourceTree = "<group>";
+		};
+		281C80AB2E48DF4700D13DA3 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				28903FF62E436EE8009E2009 /* TaskManager.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		281C80AC2E48DF6800D13DA3 /* CoreData */ = {
+			isa = PBXGroup;
+			children = (
+				28903F6F2E40E3A4009E2009 /* ToDoList.xcdatamodeld */,
+				28903FF12E424079009E2009 /* ListItem+CoreDataClass.swift */,
+				28903FF22E424079009E2009 /* ListItem+CoreDataProperties.swift */,
+			);
+			path = CoreData;
+			sourceTree = "<group>";
+		};
+		281C80AD2E49D8BC00D13DA3 /* Customs */ = {
+			isa = PBXGroup;
+			children = (
+				281C80AE2E49D8E100D13DA3 /* ListMainView.swift */,
+				28903FEA2E421BD5009E2009 /* ListItemCell.swift */,
+			);
+			path = Customs;
+			sourceTree = "<group>";
+		};
+		281C80B02E49D91000D13DA3 /* Customs */ = {
+			isa = PBXGroup;
+			children = (
+				281C80B12E49D91700D13DA3 /* TaskMainView.swift */,
+			);
+			path = Customs;
+			sourceTree = "<group>";
+		};
+		2851CC1B2E4B8F63008947C6 /* ToDoListTests */ = {
+			isa = PBXGroup;
+			children = (
+				2851CC1A2E4B8F63008947C6 /* ModuleValidityTests.swift */,
+			);
+			path = ToDoListTests;
+			sourceTree = "<group>";
+		};
+		28903F712E40E3A4009E2009 /* ToDoList */ = {
+			isa = PBXGroup;
+			children = (
+				28903FE62E42096B009E2009 /* Application */,
+				281C80AC2E48DF6800D13DA3 /* CoreData */,
+				281C80942E48934B00D13DA3 /* List */,
+				281C80A82E48D44C00D13DA3 /* Task */,
+				281C80AB2E48DF4700D13DA3 /* Utilities */,
+				281C80A02E489DC200D13DA3 /* Extensions */,
+				28903FE72E42098C009E2009 /* Resources */,
+			);
+			path = ToDoList;
+			sourceTree = "<group>";
+		};
+		28903FE62E42096B009E2009 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				28903F692E40E3A4009E2009 /* AppDelegate.swift */,
+				28903F6E2E40E3A4009E2009 /* SceneDelegate.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		28903FE72E42098C009E2009 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				28903F6A2E40E3A4009E2009 /* Assets.xcassets */,
+				28903F6B2E40E3A4009E2009 /* Info.plist */,
+				28903F6D2E40E3A4009E2009 /* LaunchScreen.storyboard */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
 		289DB3442E40E0E50053E770 = {
 			isa = PBXGroup;
 			children = (
-				289DB34F2E40E0E50053E770 /* ToDoList */,
+				28903F712E40E3A4009E2009 /* ToDoList */,
+				2851CC1B2E4B8F63008947C6 /* ToDoListTests */,
 				289DB34E2E40E0E50053E770 /* Products */,
+				F2D0055C03CDED122E6644E7 /* Pods */,
+				C2E2C871EEF71EC8F751E6AE /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -54,31 +219,66 @@
 			isa = PBXGroup;
 			children = (
 				289DB34D2E40E0E50053E770 /* ToDoList.app */,
+				2851CC0F2E4B65BB008947C6 /* ToDoListTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		C2E2C871EEF71EC8F751E6AE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E8AC3BD104C918771274CBF4 /* Pods_ToDoList.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F2D0055C03CDED122E6644E7 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				CEB71F28EAD4409638ACCDF2 /* Pods-ToDoList.debug.xcconfig */,
+				AC24A22991DA6C540181B2B9 /* Pods-ToDoList.release.xcconfig */,
+			);
+			path = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		2851CC0E2E4B65BB008947C6 /* ToDoListTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2851CC172E4B65BB008947C6 /* Build configuration list for PBXNativeTarget "ToDoListTests" */;
+			buildPhases = (
+				2851CC0B2E4B65BB008947C6 /* Sources */,
+				2851CC0C2E4B65BB008947C6 /* Frameworks */,
+				2851CC0D2E4B65BB008947C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2851CC142E4B65BB008947C6 /* PBXTargetDependency */,
+			);
+			name = ToDoListTests;
+			packageProductDependencies = (
+			);
+			productName = ToDoListTests;
+			productReference = 2851CC0F2E4B65BB008947C6 /* ToDoListTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		289DB34C2E40E0E50053E770 /* ToDoList */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 289DB3632E40E0E60053E770 /* Build configuration list for PBXNativeTarget "ToDoList" */;
 			buildPhases = (
+				7C796C26E73F5C99A0A466B7 /* [CP] Check Pods Manifest.lock */,
 				289DB3492E40E0E50053E770 /* Sources */,
 				289DB34A2E40E0E50053E770 /* Frameworks */,
 				289DB34B2E40E0E50053E770 /* Resources */,
+				47C601379212AF30D4DD81D0 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				289DB34F2E40E0E50053E770 /* ToDoList */,
-			);
 			name = ToDoList;
-			packageProductDependencies = (
-			);
 			productName = ToDoList;
 			productReference = 289DB34D2E40E0E50053E770 /* ToDoList.app */;
 			productType = "com.apple.product-type.application";
@@ -93,6 +293,10 @@
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					2851CC0E2E4B65BB008947C6 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 289DB34C2E40E0E50053E770;
+					};
 					289DB34C2E40E0E50053E770 = {
 						CreatedOnToolsVersion = 16.0;
 					};
@@ -113,46 +317,185 @@
 			projectRoot = "";
 			targets = (
 				289DB34C2E40E0E50053E770 /* ToDoList */,
+				2851CC0E2E4B65BB008947C6 /* ToDoListTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		289DB34B2E40E0E50053E770 /* Resources */ = {
+		2851CC0D2E4B65BB008947C6 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		289DB34B2E40E0E50053E770 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28903F772E40E3A4009E2009 /* Assets.xcassets in Resources */,
+				28903F792E40E3A4009E2009 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		47C601379212AF30D4DD81D0 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ToDoList/Pods-ToDoList-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ToDoList/Pods-ToDoList-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ToDoList/Pods-ToDoList-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		7C796C26E73F5C99A0A466B7 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ToDoList-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
+		2851CC0B2E4B65BB008947C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2851CC1C2E4B8F63008947C6 /* ModuleValidityTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		289DB3492E40E0E50053E770 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				281C80B22E49D91D00D13DA3 /* TaskMainView.swift in Sources */,
+				28903FF72E436EF2009E2009 /* TaskManager.swift in Sources */,
+				28903F732E40E3A4009E2009 /* AppDelegate.swift in Sources */,
+				28903F742E40E3A4009E2009 /* SceneDelegate.swift in Sources */,
+				28903FEB2E421BDB009E2009 /* ListItemCell.swift in Sources */,
+				281C80B62E49DAC200D13DA3 /* TaskInteractor.swift in Sources */,
+				281C80B82E49DAF600D13DA3 /* TaskEntity.swift in Sources */,
+				281C80A22E489DCE00D13DA3 /* UIColor.swift in Sources */,
+				28903F752E40E3A4009E2009 /* ToDoList.xcdatamodeld in Sources */,
+				281C809E2E48937400D13DA3 /* ListRouter.swift in Sources */,
+				281C80AF2E49D8E900D13DA3 /* ListMainView.swift in Sources */,
+				281C80BA2E49DAFD00D13DA3 /* TaskRouter.swift in Sources */,
+				281C809A2E48936600D13DA3 /* ListPresenter.swift in Sources */,
+				281C80B42E49DA1600D13DA3 /* TaskPresenter.swift in Sources */,
+				281C80982E48935F00D13DA3 /* ListInteractor.swift in Sources */,
+				281C80962E48935800D13DA3 /* ListViewController.swift in Sources */,
+				281C809C2E48936E00D13DA3 /* ListEntity.swift in Sources */,
+				28903FF32E424079009E2009 /* ListItem+CoreDataClass.swift in Sources */,
+				281C808E2E44A0CC00D13DA3 /* TaskViewController.swift in Sources */,
+				28903FF42E424079009E2009 /* ListItem+CoreDataProperties.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		2851CC142E4B65BB008947C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 289DB34C2E40E0E50053E770 /* ToDoList */;
+			targetProxy = 2851CC132E4B65BB008947C6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		28903F6D2E40E3A4009E2009 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				28903F6C2E40E3A4009E2009 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
+		2851CC152E4B65BB008947C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MJU7YFK2UQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.yusupjammadov.ToDoListTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ToDoList.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ToDoList";
+			};
+			name = Debug;
+		};
+		2851CC162E4B65BB008947C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MJU7YFK2UQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.yusupjammadov.ToDoListTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ToDoList.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ToDoList";
+			};
+			name = Release;
+		};
 		289DB3642E40E0E60053E770 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = CEB71F28EAD4409638ACCDF2 /* Pods-ToDoList.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = MJU7YFK2UQ;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = ToDoList/Info.plist;
+				INFOPLIST_FILE = ToDoList/Resources/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -168,19 +511,21 @@
 		};
 		289DB3652E40E0E60053E770 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = AC24A22991DA6C540181B2B9 /* Pods-ToDoList.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = MJU7YFK2UQ;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = ToDoList/Info.plist;
+				INFOPLIST_FILE = ToDoList/Resources/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -316,6 +661,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		2851CC172E4B65BB008947C6 /* Build configuration list for PBXNativeTarget "ToDoListTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2851CC152E4B65BB008947C6 /* Debug */,
+				2851CC162E4B65BB008947C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		289DB3482E40E0E50053E770 /* Build configuration list for PBXProject "ToDoList" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -335,6 +689,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		28903F6F2E40E3A4009E2009 /* ToDoList.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				28903F722E40E3A4009E2009 /* ToDoList.xcdatamodel */,
+			);
+			currentVersion = 28903F722E40E3A4009E2009 /* ToDoList.xcdatamodel */;
+			path = ToDoList.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 289DB3452E40E0E50053E770 /* Project object */;
 }
